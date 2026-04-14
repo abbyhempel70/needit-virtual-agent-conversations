@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="DELETE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category>3efd22da0b203300a1b16c2367673a10</category>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>Updates record</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{"graph_api_version":"1.0.82","variables":{"f2eea882a43b4d048d57e7b9c4f2f557":{"id":"f2eea882a43b4d048d57e7b9c4f2f557","name":"LiveAgent_application","value":{"mode":"simple","value":null},"varType":"script","category":"vaVars"}},"goals":{"primary":{"id":"primary","trigger":{"type":"primary"},"name":"primary","applicability":"","description":"","nodes":{"cc4febee9bdf4e79936a158f711f654f":{"id":"cc4febee9bdf4e79936a158f711f654f","stepType":"Start","name":"Start","greetingResponse":{"mode":"simple","value":""}},"9ff1581235f5484b837b9de7b101fd5e":{"id":"9ff1581235f5484b837b9de7b101fd5e","stepType":"TerminateGoal","name":"End","confirmationMessage":{"mode":"simple","value":""}}},"edges":[{"id":"47e5851fab6b490a9405eccc2a6b16ed","edgeType":"Edge","source":"cc4febee9bdf4e79936a158f711f654f","target":"9ff1581235f5484b837b9de7b101fd5e","sourcePort":"","targetPort":""}]}}}</graph>
+        <key_phrases>Update NeedIt Records,update,record,NeedIt</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>Update NeedIt Records</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 17:45:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>106e4a3c83d4c7101f71b5a6feaad326</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update NeedIt Records</sys_name>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1834953_needit_0">b5d1b9f08314c7101f71b5a6feaad3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">b5d1b9f08314c7101f71b5a6feaad3af</sys_scope>
+        <sys_update_name>sys_cb_topic_106e4a3c83d4c7101f71b5a6feaad326</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 17:45:29</sys_updated_on>
+        <title>Update NeedIt Records</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="DELETE" query="documentkey=106e4a3c83d4c7101f71b5a6feaad326"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt Virtual Agent Conversations">b5d1b9f08314c7101f71b5a6feaad3af</application>
+        <file_path/>
+        <instance_id>4d2177a03b742a54986d048aa4e45ad7</instance_id>
+        <instance_name>dev318647</instance_name>
+        <name>sys_cb_topic_106e4a3c83d4c7101f71b5a6feaad326</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic"><sys_cb_topic action="INSERT_OR_UPDATE"><applicability/><applicability_mode>query</applicability_mode><autopilot_topic>false</autopilot_topic><category>3efd22da0b203300a1b16c2367673a10</category><channels/><connect_queue/><context_profiles/><description>Updates record</description><dialog_acts_enabled>false</dialog_acts_enabled><expose_on_palette>false</expose_on_palette><flexible_conversation_switching>false</flexible_conversation_switching><foundational>false</foundational><graph>{"graph_api_version":"1.0.82","variables":{"f2eea882a43b4d048d57e7b9c4f2f557":{"id":"f2eea882a43b4d048d57e7b9c4f2f557","name":"LiveAgent_application","value":{"mode":"simple","value":null},"varType":"script","category":"vaVars"}},"goals":{"primary":{"id":"primary","trigger":{"type":"primary"},"name":"primary","applicability":"","description":"","nodes":{"cc4febee9bdf4e79936a158f711f654f":{"id":"cc4febee9bdf4e79936a158f711f654f","stepType":"Start","name":"Start","greetingResponse":{"mode":"simple","value":""}},"9ff1581235f5484b837b9de7b101fd5e":{"id":"9ff1581235f5484b837b9de7b101fd5e","stepType":"TerminateGoal","name":"End","confirmationMessage":{"mode":"simple","value":""}}},"edges":[{"id":"47e5851fab6b490a9405eccc2a6b16ed","edgeType":"Edge","source":"cc4febee9bdf4e79936a158f711f654f","target":"9ff1581235f5484b837b9de7b101fd5e","sourcePort":"","targetPort":""}]}}}</graph><key_phrases>Update NeedIt Records,update,record,NeedIt</key_phrases><library>false</library><live_agent>false</live_agent><model_type>nlu_keyword</model_type><modify_confirmation_enabled>false</modify_confirmation_enabled><name>Update NeedIt Records</name><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider/><palette_label/><roles/><root_topic_id/><secure_custom_input_control>false</secure_custom_input_control><source_topic_id/><sys_class_name>sys_cb_topic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-14 17:45:29</sys_created_on><sys_domain>global</sys_domain><sys_id>106e4a3c83d4c7101f71b5a6feaad326</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Update NeedIt Records</sys_name><sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1834953_needit_0">b5d1b9f08314c7101f71b5a6feaad3af</sys_package><sys_policy/><sys_scope display_value="NeedIt Virtual Agent Conversations">b5d1b9f08314c7101f71b5a6feaad3af</sys_scope><sys_update_name>sys_cb_topic_106e4a3c83d4c7101f71b5a6feaad326</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-14 17:45:29</sys_updated_on><title>Update NeedIt Records</title><triggerable_by_notification>false</triggerable_by_notification><type>STANDARD</type></sys_cb_topic><sys_translated_text action="delete_multiple" query="documentkey=106e4a3c83d4c7101f71b5a6feaad326"/></record_update>]]></payload>
+        <payload_hash>75948429</payload_hash>
+        <record_name>Update NeedIt Records</record_name>
+        <reverted_from/>
+        <source>b9d1b9f08314c7101f71b5a6feaad3b4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 17:45:29</sys_created_on>
+        <sys_id>546e4a3c83d4c7101f71b5a6feaad32c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d8d1929eb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 17:45:29</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>146e4a3cb3d4c71026370827de5bbe2b</update_guid>
+        <update_guid_history>146e4a3cb3d4c71026370827de5bbe2b:75948429</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 18:13:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic">sys_cb_topic</sys_db_object>
+        <sys_id>00e81cbf88d243958003a6dc572dd1d1</sys_id>
+        <sys_metadata>106e4a3c83d4c7101f71b5a6feaad326</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update NeedIt Records</sys_name>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1834953_needit_0">b5d1b9f08314c7101f71b5a6feaad3af</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">b5d1b9f08314c7101f71b5a6feaad3af</sys_scope>
+        <sys_scope_delete display_value="">8c232b147ce24bf692453a5144884484</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_106e4a3c83d4c7101f71b5a6feaad326</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_106e4a3c83d4c7101f71b5a6feaad326">546e4a3c83d4c7101f71b5a6feaad32c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 18:13:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
